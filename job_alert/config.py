@@ -21,6 +21,28 @@ class FilterConfig:
     exclude_locations: list[str] = field(default_factory=list)
     remote_ok: bool = True
     max_age_hours: int | None = 72
+    # A title also passes if it says "analyst" plus one of these words (e.g. "Analyst, Reporting & Data").
+    analyst_keywords: list[str] = field(default_factory=list)
+
+
+@dataclass
+class FitTier:
+    score: int
+    terms: list[str] = field(default_factory=list)
+
+
+@dataclass
+class FitConfig:
+    default: int = 6
+    tiers: list[FitTier] = field(default_factory=list)
+    minus_one: list[str] = field(default_factory=list)
+
+
+@dataclass
+class FeedConfig:
+    # Only matches with at least this fit go into the feed file (python -m job_alert run --feed PATH).
+    min_fit: int = 6
+    keep_days: int = 14
 
 
 @dataclass
@@ -35,6 +57,8 @@ class ScoringConfig:
 class Settings:
     filters: FilterConfig
     scoring: ScoringConfig
+    fit: FitConfig = field(default_factory=FitConfig)
+    feed: FeedConfig = field(default_factory=FeedConfig)
     # Workday has no "list everything" feed, so we search each tenant by keyword.
     workday_search_terms: list[str] = field(default_factory=list)
     workday_max_pages: int = 3
@@ -42,9 +66,13 @@ class Settings:
 
 def load_settings(path: str | Path) -> Settings:
     raw = yaml.safe_load(Path(path).read_text()) or {}
+    fit_raw = dict(raw.get("fit") or {})
+    fit_raw["tiers"] = [FitTier(**t) for t in fit_raw.get("tiers") or []]
     return Settings(
         filters=FilterConfig(**(raw.get("filters") or {})),
         scoring=ScoringConfig(**(raw.get("scoring") or {})),
+        fit=FitConfig(**fit_raw),
+        feed=FeedConfig(**(raw.get("feed") or {})),
         workday_search_terms=list((raw.get("workday") or {}).get("search_terms") or []),
         workday_max_pages=int((raw.get("workday") or {}).get("max_pages", 3)),
     )

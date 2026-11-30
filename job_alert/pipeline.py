@@ -1,20 +1,29 @@
-"""One run: fetch every board, keep new matches, score them, alert, remember them."""
+"""One run: fetch every board, keep new matches, score them, alert, remember them.
+
+With a feed path, every fresh match with a good enough quick fit also goes into the
+feed file (see feed.py), which de-duplicates on its own.
+"""
 
 from __future__ import annotations
 
 import logging
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 
+from job_alert import feed as feed_mod
 from job_alert import filters
 from job_alert.config import Settings
 from job_alert.fetchers import fetch_company, make_session, workday
+from job_alert.fit import fit_score
 from job_alert.models import Company, Job
 from job_alert.notifier import notify
 from job_alert.scorer import Scorer, load_resume
 from job_alert.store import SeenStore
 
 log = logging.getLogger(__name__)
+
+WORKDAY_COOLDOWN_SECONDS = 60
 
 
 @dataclass
@@ -25,6 +34,7 @@ class RunSummary:
     alerted: int = 0
     failed_companies: int = 0
     seeded: bool = False
+    feed_added: int = 0
 
 
 def fetch_all(companies: list[Company], settings: Settings, workers: int = 8) -> tuple[list[Job], int]:
@@ -38,12 +48,23 @@ def fetch_all(companies: list[Company], settings: Settings, workers: int = 8) ->
     serial = [c for c in enabled if c.ats == "workday"]
 
     def fetch_serial() -> list[tuple[Company, list[Job] | Exception]]:
+        # Workday answers "too many requests" (429) in bursts. A gentler session gives up on a
+        # site quickly, and after two sites in a row are refused the run cools off for a minute
+        # before going on, instead of burning the whole run on retries.
+        wd_session = make_session(retries=2, backoff=4.0)
         out = []
+        refused_in_a_row = 0
         for c in serial:
+            if refused_in_a_row >= 2:
+                log.info("Workday is refusing requests; pausing %ds", WORKDAY_COOLDOWN_SECONDS)
+                time.sleep(WORKDAY_COOLDOWN_SECONDS)
+                refused_in_a_row = 0
             try:
-                out.append((c, fetch_company(c, session, settings)))
+                out.append((c, fetch_company(c, wd_session, settings)))
+                refused_in_a_row = 0
             except Exception as exc:
                 out.append((c, exc))
+                refused_in_a_row += 1 if "429" in str(exc) else 0
         return out
 
     def record(company: Company, result) -> None:
@@ -75,12 +96,17 @@ def run(
     *,
     dry_run: bool = False,
     seed: bool | None = None,
+    feed_path: str | None = None,
 ) -> RunSummary:
     summary = RunSummary()
     jobs, summary.failed_companies = fetch_all(companies, settings)
     summary.fetched = len(jobs)
+    for job in jobs:
+        job.fit = fit_score(job, settings.fit, settings.filters.locations)
 
-    known_boards = store.known_boards()
+    if feed_path:
+        summary.feed_added = write_feed(jobs, settings, feed_path, dry_run=dry_run)
+
     new_jobs = store.unseen(jobs)
     summary.new = len(new_jobs)
 
@@ -96,16 +122,7 @@ def run(
         log.info("Seed run: stored %d existing postings, no alerts sent.", len(new_jobs))
         return summary
 
-    # A board that has never returned jobs before (it failed on earlier runs, or you just added
-    # it) gets seeded silently too, so it doesn't flood you with its whole backlog.
-    # --no-seed turns this off along with the first-run seed.
-    first_time = [j for j in new_jobs if auto_seed and (j.source, j.company.lower()) not in known_boards]
-    if first_time:
-        boards = sorted({j.company for j in first_time})
-        log.info("First successful check of %s: stored %d postings, no alerts.", ", ".join(boards), len(first_time))
-    first_keys = {j.key for j in first_time}
-    candidates = [j for j in new_jobs if j.key not in first_keys]
-
+    candidates = new_jobs
     matches = filters.apply_filters(candidates, settings.filters)
     summary.matched = len(matches)
 
@@ -132,3 +149,30 @@ def run(
     if not dry_run:
         store.mark_seen(new_jobs, alerted={j.key for j in matches})
     return summary
+
+
+def write_feed(jobs: list[Job], settings: Settings, path: str, dry_run: bool = False) -> int:
+    """Every fresh match with fit >= feed.min_fit that isn't in the feed file yet."""
+    picked = [j for j in filters.apply_filters(jobs, settings.filters) if (j.fit or 0) >= settings.feed.min_fit]
+    picked = [j for j in picked if j.key not in feed_mod.keys_in(path)]
+    seen: set[tuple[str, str, str]] = set()
+    unique = []
+    for j in sorted(picked, key=lambda j: j.fit or 0, reverse=True):
+        k = (j.title.lower(), j.company.lower(), (j.location or "").lower())
+        if k not in seen:  # Workday often lists one req once per search term
+            seen.add(k)
+            unique.append(j)
+    session = make_session()
+    for job in unique:
+        if job.source == "workday" and not job.description:
+            try:
+                workday.add_description(job, session)
+            except Exception as exc:
+                log.warning("No Workday description for %s: %s", job.key, exc)
+    # A real posting date from the description can show it's older than it looked.
+    unique = filters.apply_filters(unique, settings.filters)
+    for job in unique:
+        log.info("Feed: [%s] %s - %s (%s)", job.fit, job.title, job.company, job.location)
+    if dry_run:
+        return len(unique)
+    return feed_mod.update_feed(path, unique, keep_days=settings.feed.keep_days)

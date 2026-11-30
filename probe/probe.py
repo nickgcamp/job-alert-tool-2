@@ -18,16 +18,3 @@ for term in ["analyst", ""]:
         print("  facets:", [f.get("facetParameter") for f in p.get("facets", [])])
         time.sleep(3)
     body = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": term, "sortBy": "postedOn"}
-for path in sys.argv[1:]:
-    for c in load_companies(path):
-        t0 = time.time()
-        try:
-            jobs = fetch_company(c, session, settings)
-            m = [j for j in jobs if "analyst" in j.title.lower() or "fp&a" in j.title.lower()]
-            print(f"OK   {c.name:22} {c.ats:10} {len(jobs):4} jobs, {len(m):3} analyst-ish  {time.time()-t0:.0f}s")
-            for j in m[:6]:
-                print(f"       - {j.title} | {j.location} | remote={j.remote} | {j.posted_at}")
-        except Exception as e:
-            print(f"FAIL {c.name:22} {c.ats:10} {str(e)[:150]}")
-        if c.ats == "workday":
-            time.sleep(2)

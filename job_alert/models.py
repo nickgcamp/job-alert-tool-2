@@ -29,7 +29,9 @@ class Job:
     posted_at: datetime | None = None
     remote: bool = False
     description: str = ""
-    # Filled in later by the scorer (optional).
+    salary: str | None = None
+    # Filled in later: quick title/location fit (1-10) and the optional Claude score.
+    fit: int | None = None
     score: int | None = None
     score_reasons: list[str] = field(default_factory=list)
 

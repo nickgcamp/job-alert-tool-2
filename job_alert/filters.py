@@ -23,9 +23,13 @@ def matches_any(text: str, terms: list[str]) -> bool:
 
 
 def title_ok(job: Job, cfg: FilterConfig) -> bool:
-    if cfg.include_titles and not matches_any(job.title, cfg.include_titles):
+    if matches_any(job.title, cfg.exclude_titles):
         return False
-    return not matches_any(job.title, cfg.exclude_titles)
+    if not cfg.include_titles and not cfg.analyst_keywords:
+        return True
+    if matches_any(job.title, cfg.include_titles):
+        return True
+    return matches_any(job.title, ["analyst", "analysts"]) and matches_any(job.title, cfg.analyst_keywords)
 
 
 def location_ok(job: Job, cfg: FilterConfig) -> bool:

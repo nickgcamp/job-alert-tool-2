@@ -1,28 +1,85 @@
 # What counts as a match. Terms are case-insensitive whole words/phrases.
 
 filters:
+  # A title passes if it contains one of these phrases...
   include_titles:
     - fp&a
     - fp & a
     - financial planning
     - financial analyst
     - finance analyst
-    - senior financial analyst
-    - sr financial analyst
-    - sr. financial analyst
-    - business finance analyst
-    - corporate finance analyst
-    - commercial finance analyst
+    - financial reporting analyst
     - strategic finance
+    - commercial finance
+    - corporate finance analyst
+    - business finance analyst
+    - pricing analyst
+    - business intelligence
+    - bi analyst
+    - data analyst
+    - reporting analyst
+    - analytics analyst
+    - business analyst
+    - decision support
+    - revenue analyst
+    - planning analyst
+    - budget analyst
+    - insights analyst
+  # ...or says "analyst" along with one of these words (e.g. "Senior Analyst, Analytics & Insights").
+  analyst_keywords:
+    - finance
+    - financial
+    - fp&a
+    - pricing
+    - data
+    - reporting
+    - analytics
+    - insights
+    - bi
+    - business intelligence
+    - revenue
+    - planning
+    - decision support
+    - performance
+    - forecasting
+    - budget
   exclude_titles:
     - intern
+    - interns
     - internship
     - co-op
+    - summer
+    - campus
+    - new grad
+    - class of
+    - development program
     - director
     - vice president
     - vp
+    - avp
     - chief
     - head of
+    - data engineer
+    - data engineering
+    - data scientist
+    - data science
+    - machine learning
+    - accountant
+    - accounting
+    - tax
+    - audit
+    - auditor
+    - marketing operations
+    - marketing ops
+    - security
+    - cybersecurity
+    - clinical
+    - credit analyst
+    - underwriter
+    - software
+    - recruiter
+    - temporary
+    - adjunct
   # A job passes if its location matches any of these, or it's remote and remote_ok is true.
   locations:
     - minneapolis
@@ -44,15 +101,70 @@ filters:
     - shakopee
     - eagan
     - st. louis park
+    - arden hills
+    - mendota heights
+    - inver grove heights
+    - woodbury
+    - maplewood
+    - burnsville
+    - chaska
+    - wayzata
+    - hopkins
+    - brooklyn park
+    - fridley
+    - shoreview
+    - oakdale
+    - lakeville
+    - apple valley
   exclude_locations:
     - canada
     - united kingdom
+    - uk
     - london
+    - ireland
     - india
     - philippines
+    - mexico
+    - brazil
+    - colombia
+    - costa rica
+    - argentina
+    - germany
+    - france
+    - spain
+    - netherlands
+    - poland
+    - portugal
+    - israel
+    - australia
+    - singapore
+    - japan
+    - emea
+    - apac
+    - latam
+    - europe
   remote_ok: true
   # Skip postings older than this (when the board gives a date). Repeats are blocked by the database either way.
   max_age_hours: 72
+
+# Quick 1-10 fit from the title (first tier that matches wins), -1 for a lead/manager-level
+# title, +1 for a Twin Cities location. No API key needed.
+fit:
+  default: 6
+  tiers:
+    - score: 8
+      terms: [fp&a, fp & a, financial planning, financial analyst, finance analyst, pricing analyst,
+              business intelligence, bi analyst, decision support, strategic finance, commercial finance]
+    - score: 7
+      terms: [data analyst, reporting analyst, analytics analyst, revenue analyst, planning analyst,
+              budget analyst, insights analyst, analytics, insights, reporting, finance, financial, pricing]
+    - score: 6
+      terms: [business analyst, data]
+  minus_one: [lead, principal, manager, staff]
+
+feed:
+  min_fit: 6
+  keep_days: 14
 
 workday:
   # Workday has no "list all jobs" feed, so each Workday company is searched with these terms.
