@@ -57,9 +57,8 @@ filters:
 workday:
   # Workday has no "list all jobs" feed, so each Workday company is searched with these terms.
   search_terms:
-    - financial analyst
+    - analyst
     - fp&a
-    - financial planning
   max_pages: 2
 
 scoring:

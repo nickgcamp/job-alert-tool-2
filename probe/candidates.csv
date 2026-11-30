@@ -1,0 +1,76 @@
+name,ats,board,enabled
+Mosaic,workday,https://mosaic.wd5.myworkdayjobs.com/mosaic,true
+Datasite,workday,https://datasite.wd1.myworkdayjobs.com/datasite,true
+Wells Fargo,workday,https://wf.wd1.myworkdayjobs.com/WellsFargoJobs,true
+Federal Reserve,workday,https://rb.wd5.myworkdayjobs.com/FRS,true
+UM Physicians,workday,https://umphysicians.wd1.myworkdayjobs.com/umpcareers,true
+Agiliti,workday,https://agiliti.wd5.myworkdayjobs.com/Careers,true
+Ovative,workday,https://ovative.wd12.myworkdayjobs.com/ovative,true
+Abbott,workday,https://abbott.wd5.myworkdayjobs.com/abbottcareers,true
+Daikin Applied,workday,https://daikinapplied.wd1.myworkdayjobs.com/daikin-careers,true
+Old Republic Title,workday,https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle,true
+Brown & Brown,workday,https://bbinsurance.wd1.myworkdayjobs.com/Careers,true
+Minnesota State,workday,https://minnstate.wd1.myworkdayjobs.com/Minnesota_State_Careers,true
+Lacek,greenhouse,lacek,true
+Tactile Medical,greenhouse,tactilemedical,true
+Northmarq,greenhouse,northmarq,true
+Anaplan,greenhouse,anaplan,true
+Thoropass,greenhouse,thoropass,true
+Greenhouse,greenhouse,greenhouse,true
+Amwell,greenhouse,amwell,true
+Stripe,greenhouse,stripe,true
+Brex,greenhouse,brex,true
+GitLab,greenhouse,gitlab,true
+Figma,greenhouse,figma,true
+Airbnb,greenhouse,airbnb,true
+Coinbase,greenhouse,coinbase,true
+Robinhood,greenhouse,robinhood,true
+Affirm,greenhouse,affirm,true
+Chime,greenhouse,chime,true
+Datadog,greenhouse,datadog,true
+Toast,greenhouse,toast,true
+Dropbox,greenhouse,dropbox,true
+Reddit,greenhouse,reddit,true
+Duolingo,greenhouse,duolingo,true
+Instacart,greenhouse,instacart,true
+Lyft,greenhouse,lyft,true
+Squarespace,greenhouse,squarespace,true
+Samsara,greenhouse,samsara,true
+Gusto,greenhouse,gusto,true
+Carta,greenhouse,carta,true
+Anthropic,greenhouse,anthropic,true
+Webflow,greenhouse,webflow,true
+Calendly,greenhouse,calendly,true
+Grammarly,greenhouse,grammarly,true
+Attentive,greenhouse,attentive,true
+Klaviyo,greenhouse,klaviyo,true
+Checkr,greenhouse,checkr,true
+Mercury,greenhouse,mercury,true
+Upstart,greenhouse,upstart,true
+SoFi,greenhouse,sofi,true
+Marqeta,greenhouse,marqeta,true
+Pinterest,greenhouse,pinterest,true
+Okta,greenhouse,okta,true
+Twilio,greenhouse,twilio,true
+Elastic,greenhouse,elastic,true
+Asana,greenhouse,asana,true
+Vimeo,greenhouse,vimeo,true
+Bold Orange,lever,bold-orange,true
+Brighton Jones,lever,brightonjones,true
+Quantum Health,lever,quantum-health,true
+Plaid,lever,plaid,true
+Palantir,lever,palantir,true
+Spotify,lever,spotify,true
+Wealthfront,lever,wealthfront,true
+Nylas,ashby,nylas,true
+Ramp,ashby,ramp,true
+Notion,ashby,notion,true
+Zapier,ashby,zapier,true
+OpenAI,ashby,openai,true
+Deel,ashby,deel,true
+Linear,ashby,linear,true
+Rippling,ashby,rippling,true
+Vanta,ashby,vanta,true
+Plaid Ashby,ashby,plaid,true
+Mercury Ashby,ashby,mercury,true
+Zapier GH,greenhouse,zapier,true
