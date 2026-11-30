@@ -32,6 +32,7 @@ def main(argv: list[str] | None = None) -> int:
     seed.add_argument("--seed", dest="seed", action="store_true", default=None, help="store current jobs, no alerts")
     seed.add_argument("--no-seed", dest="seed", action="store_false", help="alert even if the database is empty")
     p_run.add_argument("--feed", default=None, help="JSON feed file to add fresh good-fit matches to")
+    p_run.add_argument("--max-age-hours", type=int, default=None, help="override filters.max_age_hours for this run")
     p_run.add_argument("-v", "--verbose", action="store_true")
 
     p_check = sub.add_parser("check", help="try each board once and print counts and matches")
@@ -50,6 +51,8 @@ def main(argv: list[str] | None = None) -> int:
     settings = load_settings(args.config)
     if args.cmd == "check":
         return check(load_companies(args.companies), settings)
+    if args.max_age_hours:
+        settings.filters.max_age_hours = args.max_age_hours
     companies = load_companies(args.companies)
     store = SeenStore(args.db)
     try:

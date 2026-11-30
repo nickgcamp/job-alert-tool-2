@@ -6,7 +6,12 @@ on:
     # scheduled runs late or skips some, so two slots an hour keeps the gaps short.
     - cron: "17 11-23,0-2 * * *"
     - cron: "47 11-23,0-2 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      max_age_hours:
+        description: "Look back this many hours for this run only (e.g. 504 = 3 weeks to backfill the feed)"
+        required: false
+        default: ""
 
 permissions:
   contents: write # to save the feed file on the job-feed branch
@@ -53,7 +58,8 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESUME_TEXT: ${{ secrets.RESUME_TEXT }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
-        run: python -m job_alert run --feed feed/jobs.json
+          MAX_AGE_HOURS: ${{ inputs.max_age_hours }}
+        run: python -m job_alert run --feed feed/jobs.json ${MAX_AGE_HOURS:+--max-age-hours "$MAX_AGE_HOURS"}
 
       - name: Save seen-jobs database
         if: always()
