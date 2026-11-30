@@ -23,7 +23,7 @@ from job_alert.store import SeenStore
 
 log = logging.getLogger(__name__)
 
-WORKDAY_COOLDOWN_SECONDS = 60
+WORKDAY_COOLDOWN_SECONDS = 90
 
 
 @dataclass
@@ -37,6 +37,27 @@ class RunSummary:
     feed_added: int = 0
 
 
+def fetch_workday_serially(companies: list[Company], settings: Settings) -> list[tuple[Company, list[Job] | Exception]]:
+    """Workday answers "too many requests" (429) quickly, and seems to count every company's
+    site together per caller. So: one site at a time, well spaced (see workday.py), a
+    session that gives up on a site fast, and a cool-off after two refusals in a row."""
+    wd_session = make_session(retries=1, backoff=10.0)
+    out: list[tuple[Company, list[Job] | Exception]] = []
+    refused_in_a_row = 0
+    for c in companies:
+        if refused_in_a_row >= 2:
+            log.info("Workday is refusing requests; pausing %ds", WORKDAY_COOLDOWN_SECONDS)
+            time.sleep(WORKDAY_COOLDOWN_SECONDS)
+            refused_in_a_row = 0
+        try:
+            out.append((c, fetch_company(c, wd_session, settings)))
+            refused_in_a_row = 0
+        except Exception as exc:
+            out.append((c, exc))
+            refused_in_a_row = refused_in_a_row + 1 if "429" in str(exc) else 0
+    return out
+
+
 def fetch_all(companies: list[Company], settings: Settings, workers: int = 8) -> tuple[list[Job], int]:
     """Greenhouse, Lever and Ashby boards run in parallel; Workday sites run one at a time
     (they share a rate limit), alongside the others."""
@@ -48,24 +69,7 @@ def fetch_all(companies: list[Company], settings: Settings, workers: int = 8) ->
     serial = [c for c in enabled if c.ats == "workday"]
 
     def fetch_serial() -> list[tuple[Company, list[Job] | Exception]]:
-        # Workday answers "too many requests" (429) in bursts. A gentler session gives up on a
-        # site quickly, and after two sites in a row are refused the run cools off for a minute
-        # before going on, instead of burning the whole run on retries.
-        wd_session = make_session(retries=2, backoff=4.0)
-        out = []
-        refused_in_a_row = 0
-        for c in serial:
-            if refused_in_a_row >= 2:
-                log.info("Workday is refusing requests; pausing %ds", WORKDAY_COOLDOWN_SECONDS)
-                time.sleep(WORKDAY_COOLDOWN_SECONDS)
-                refused_in_a_row = 0
-            try:
-                out.append((c, fetch_company(c, wd_session, settings)))
-                refused_in_a_row = 0
-            except Exception as exc:
-                out.append((c, exc))
-                refused_in_a_row += 1 if "429" in str(exc) else 0
-        return out
+        return fetch_workday_serially(serial, settings)
 
     def record(company: Company, result) -> None:
         nonlocal failed

@@ -77,6 +77,8 @@ filters:
     - credit analyst
     - underwriter
     - software
+    - product manager
+    - systems analyst
     - recruiter
     - temporary
     - adjunct
@@ -168,10 +170,10 @@ feed:
 
 workday:
   # Workday has no "list all jobs" feed, so each Workday company is searched with these terms.
+  # One request per site: "analyst" results come back newest first, and 20 covers a few days.
   search_terms:
     - analyst
-    - fp&a
-  max_pages: 2
+  max_pages: 1
 
 scoring:
   # Needs ANTHROPIC_API_KEY plus RESUME_TEXT (or resume.txt). Leave off until the basics work.

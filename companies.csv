@@ -7,8 +7,9 @@
 #   python -m job_alert detect <url>
 # and paste the row it prints below.
 #
-# Starter list: Twin Cities employers whose boards were found in public job links (Nov 2026).
-# Not yet tested live. If a board fails on the first run, check its careers page and fix or disable the row.
+# Twin Cities employers plus remote-friendly tech and fintech companies with finance and data teams.
+# Greenhouse, Lever and Ashby rows were checked live on Nov 30, 2026. Workday sites often refuse
+# requests from shared cloud IPs (429); those rows are kept and retried every run.
 name,ats,board,enabled
 
 # Large employers (Workday)
@@ -35,13 +36,81 @@ Deluxe,workday,https://deluxe.wd5.myworkdayjobs.com/USA_CAN,true
 Sleep Number,workday,https://sleepnumber.wd5.myworkdayjobs.com/sleepnumber,true
 Allina Health,workday,https://allina.wd5.myworkdayjobs.com/External,true
 Arctic Wolf,workday,https://arcticwolf.wd1.myworkdayjobs.com/External,true
+Wells Fargo,workday,https://wf.wd1.myworkdayjobs.com/WellsFargoJobs,true
+Mosaic,workday,https://mosaic.wd5.myworkdayjobs.com/mosaic,true
+Datasite,workday,https://datasite.wd1.myworkdayjobs.com/datasite,true
+Federal Reserve System,workday,https://rb.wd5.myworkdayjobs.com/FRS,true
+University of Minnesota Physicians,workday,https://umphysicians.wd1.myworkdayjobs.com/umpcareers,true
+Agiliti,workday,https://agiliti.wd5.myworkdayjobs.com/Careers,true
+Ovative Group,workday,https://ovative.wd12.myworkdayjobs.com/ovative,true
+Abbott,workday,https://abbott.wd5.myworkdayjobs.com/abbottcareers,true
+Daikin Applied,workday,https://daikinapplied.wd1.myworkdayjobs.com/daikin-careers,true
+Old Republic Title,workday,https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle,true
+Brown & Brown,workday,https://bbinsurance.wd1.myworkdayjobs.com/Careers,true
+Minnesota State,workday,https://minnstate.wd1.myworkdayjobs.com/Minnesota_State_Careers,true
 
-# Tech and fintech
+# Twin Cities tech, fintech and others (Greenhouse, Lever, Ashby)
 Jamf,greenhouse,jamf,true
 Sezzle,greenhouse,sezzle,true
 # "branch" looked like the Branch payments app's board but the page didn't name Minneapolis. Check before relying on it.
 Branch,greenhouse,branch,true
 Field Nation,lever,fieldnation,true
+Tactile Medical,greenhouse,tactilemedical,true
+Northmarq,greenhouse,northmarq,true
+Lacek,greenhouse,lacek,true
+Bold Orange,lever,bold-orange,true
+
+# Remote-friendly tech and fintech with finance and data teams
+Stripe,greenhouse,stripe,true
+Coinbase,greenhouse,coinbase,true
+Affirm,greenhouse,affirm,true
+Brex,greenhouse,brex,true
+Robinhood,greenhouse,robinhood,true
+Chime,greenhouse,chime,true
+SoFi,greenhouse,sofi,true
+Upstart,greenhouse,upstart,true
+Mercury,greenhouse,mercury,true
+Carta,greenhouse,carta,true
+Gusto,greenhouse,gusto,true
+Toast,greenhouse,toast,true
+Samsara,greenhouse,samsara,true
+Instacart,greenhouse,instacart,true
+Twilio,greenhouse,twilio,true
+GitLab,greenhouse,gitlab,true
+Figma,greenhouse,figma,true
+Airbnb,greenhouse,airbnb,true
+Datadog,greenhouse,datadog,true
+Dropbox,greenhouse,dropbox,true
+Reddit,greenhouse,reddit,true
+Duolingo,greenhouse,duolingo,true
+Lyft,greenhouse,lyft,true
+Squarespace,greenhouse,squarespace,true
+Pinterest,greenhouse,pinterest,true
+Okta,greenhouse,okta,true
+Elastic,greenhouse,elastic,true
+Asana,greenhouse,asana,true
+Klaviyo,greenhouse,klaviyo,true
+Attentive,greenhouse,attentive,true
+Checkr,greenhouse,checkr,true
+Anaplan,greenhouse,anaplan,true
+Anthropic,greenhouse,anthropic,true
+Amwell,greenhouse,amwell,true
+Thoropass,greenhouse,thoropass,true
+Greenhouse,greenhouse,greenhouse,true
+Calendly,greenhouse,calendly,true
+Palantir,lever,palantir,true
+Spotify,lever,spotify,true
+Wealthfront,lever,wealthfront,true
+Quantum Health,lever,quantum-health,true
+Brighton Jones,lever,brightonjones,true
+Plaid,ashby,plaid,true
+Ramp,ashby,ramp,true
+Notion,ashby,notion,true
+OpenAI,ashby,openai,true
+Linear,ashby,linear,true
+Vanta,ashby,vanta,true
+Zapier,ashby,zapier,true
+Nylas,ashby,nylas,true
 
 # Not supported yet (their boards run on other systems):
 #   Best Buy, UnitedHealth Group / Optum (Taleo), Cargill and Boston Scientific (SuccessFactors),

@@ -18,6 +18,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python probe/probe.py || true
       - run: python -m job_alert check probe/candidates.csv
-      - run: python -m job_alert check companies.csv

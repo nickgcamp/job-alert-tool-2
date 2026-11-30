@@ -71,14 +71,17 @@ def check(companies, settings) -> int:
     from job_alert.fetchers import fetch_company, make_session
     from job_alert.fit import fit_score
 
+    from job_alert.pipeline import fetch_workday_serially
+
     session = make_session()
+    others = [c for c in companies if c.ats != "workday"]
+    results = [(c, _try(fetch_company, c, session, settings)) for c in others]
+    results += fetch_workday_serially([c for c in companies if c.ats == "workday"], settings)
     failed = 0
-    for c in companies:
-        try:
-            jobs = fetch_company(c, session, settings)
-        except Exception as exc:
+    for c, jobs in results:
+        if isinstance(jobs, Exception):
             failed += 1
-            print(f"FAIL {c.name:24} {c.ats:10} {str(exc)[:160]}")
+            print(f"FAIL {c.name:24} {c.ats:10} {str(jobs)[:160]}")
             continue
         for j in jobs:
             j.fit = fit_score(j, settings.fit, settings.filters.locations)
@@ -89,3 +92,10 @@ def check(companies, settings) -> int:
                   else f"       [{j.fit}] {j.title} | {j.location}")
     print(f"{len(companies) - failed} of {len(companies)} boards answered")
     return 0
+
+
+def _try(fn, *args):
+    try:
+        return fn(*args)
+    except Exception as exc:
+        return exc
