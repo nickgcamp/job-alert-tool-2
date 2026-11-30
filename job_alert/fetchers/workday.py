@@ -29,7 +29,7 @@ _LOCALE = re.compile(r"^[a-z]{2}-[A-Z]{2}$")
 
 # Workday appears to rate-limit by client IP across all its customers' sites, so calls to
 # different companies count together. Space every Workday request out, one at a time.
-MIN_INTERVAL_SECONDS = 8.0
+MIN_INTERVAL_SECONDS = 5.0
 _lock = threading.Lock()
 _last_call = 0.0
 

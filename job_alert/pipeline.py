@@ -7,7 +7,7 @@ feed file (see feed.py), which de-duplicates on its own.
 from __future__ import annotations
 
 import logging
-import time
+import random
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 
@@ -23,7 +23,7 @@ from job_alert.store import SeenStore
 
 log = logging.getLogger(__name__)
 
-WORKDAY_COOLDOWN_SECONDS = 90
+WORKDAY_GIVE_UP_AFTER = 4
 
 
 @dataclass
@@ -38,17 +38,20 @@ class RunSummary:
 
 
 def fetch_workday_serially(companies: list[Company], settings: Settings) -> list[tuple[Company, list[Job] | Exception]]:
-    """Workday answers "too many requests" (429) quickly, and seems to count every company's
-    site together per caller. So: one site at a time, well spaced (see workday.py), a
-    session that gives up on a site fast, and a cool-off after two refusals in a row."""
-    wd_session = make_session(retries=1, backoff=10.0)
+    """Workday answers "too many requests" (429) quickly and seems to count every company's
+    site together per caller IP, and GitHub's shared runners often start out over the limit.
+    So: one site at a time, spaced out (see workday.py), sites in a fresh random order each run
+    so every site gets early turns, and stop for this run after a few refusals in a row.
+    Postings stay up for days, so a site missed now is caught by a later run."""
+    order = list(companies)
+    random.shuffle(order)
+    wd_session = make_session(retries=1, backoff=5.0)
     out: list[tuple[Company, list[Job] | Exception]] = []
     refused_in_a_row = 0
-    for c in companies:
-        if refused_in_a_row >= 2:
-            log.info("Workday is refusing requests; pausing %ds", WORKDAY_COOLDOWN_SECONDS)
-            time.sleep(WORKDAY_COOLDOWN_SECONDS)
-            refused_in_a_row = 0
+    for c in order:
+        if refused_in_a_row >= WORKDAY_GIVE_UP_AFTER:
+            out.append((c, RuntimeError("skipped this run: Workday is refusing requests (429)")))
+            continue
         try:
             out.append((c, fetch_company(c, wd_session, settings)))
             refused_in_a_row = 0
