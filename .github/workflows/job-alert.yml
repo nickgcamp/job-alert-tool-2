@@ -2,12 +2,14 @@ name: job-alert
 
 on:
   schedule:
-    # Every hour at :17 (GitHub runs cron in UTC and may start a few minutes late).
-    - cron: "17 * * * *"
+    # Twice an hour from 5 AM to 8:47 PM Central (cron is in UTC). GitHub often starts
+    # scheduled runs late or skips some, so two slots an hour keeps the gaps short.
+    - cron: "17 11-23,0-2 * * *"
+    - cron: "47 11-23,0-2 * * *"
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write # to save the feed file on the job-feed branch
 
 concurrency:
   group: job-alert
@@ -16,9 +18,15 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+
+      # The feed of good-fit matches lives on its own branch so main's history stays clean.
+      - uses: actions/checkout@v4
+        with:
+          ref: job-feed
+          path: feed
 
       - uses: actions/setup-python@v5
         with:
@@ -45,7 +53,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESUME_TEXT: ${{ secrets.RESUME_TEXT }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
-        run: python -m job_alert run
+        run: python -m job_alert run --feed feed/jobs.json
 
       - name: Save seen-jobs database
         if: always()
@@ -53,3 +61,15 @@ jobs:
         with:
           path: data/seen_jobs.db
           key: seen-jobs-${{ github.run_id }}
+
+      - name: Publish feed
+        if: always()
+        working-directory: feed
+        run: |
+          git add jobs.json
+          if git diff --cached --quiet; then echo "Feed unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Feed update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git push -q origin HEAD:job-feed && exit 0; sleep 5; git pull -q --rebase origin job-feed; done
+          exit 1

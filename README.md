@@ -38,7 +38,7 @@ Lever or Ashby. Together these cover a big share of the market.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
-pytest -q                                  # 51 tests, no network needed
+pytest -q                                  # no network needed
 
 # 1. Add companies (see "Choosing companies" below)
 python -m job_alert detect "<a job posting URL from the company's careers page>"
@@ -80,12 +80,29 @@ fintech and SaaS companies. A list of 20 to 40 boards is plenty for an hourly ch
 Everything lives in `config.yaml`:
 
 - `include_titles` / `exclude_titles`: case-insensitive whole phrases. `fp&a` matches
-  "Sr. FP&A Analyst" but `vp` doesn't match "VPN".
+  "Sr. FP&A Analyst" but `vp` doesn't match "VPN". A title also passes if it says
+  "analyst" plus one of the `analyst_keywords` ("Sr. Analyst, Reporting & Data").
 - `locations`: a job passes if its location matches one of these, or it's remote and
   `remote_ok` is true. `exclude_locations` always wins.
 - `max_age_hours`: skips older postings when the board gives a date.
 - `workday.search_terms`: Workday has no "list everything" call, so each Workday site is
   searched with these terms.
+
+## Quick fit score and the JSON feed
+
+Every posting gets a rough 1-10 fit from its title and location (`fit:` in `config.yaml`):
+target role families score highest, lead/manager titles lose a point, and a Twin Cities
+location gains one. No API key needed.
+
+`python -m job_alert run --feed feed/jobs.json` also adds every fresh match with a fit of
+`feed.min_fit` or more to a JSON file, newest first, kept for `feed.keep_days`. Each entry
+has title, company, location, remote, salary (when the posting states a range), posted
+date, link, fit and when it was found. The file de-duplicates by itself, so other tools
+can read it and pick up anything they don't have yet. The GitHub workflow keeps it on the
+`job-feed` branch.
+
+`python -m job_alert check [companies.csv]` tries each board once and prints what it
+returns, handy before adding new rows.
 
 ## Alerts
 
@@ -116,8 +133,10 @@ blocks an alert.
 
 ## Run it every hour on GitHub Actions (free for public repos)
 
-`.github/workflows/job-alert.yml` runs `python -m job_alert run` at 17 minutes past every
-hour, and you can also start it by hand from the Actions tab.
+`.github/workflows/job-alert.yml` runs `python -m job_alert run --feed feed/jobs.json` at
+:17 and :47 from 5 AM to 9 PM Central, saves the feed to the `job-feed` branch, and you can
+also start it by hand from the Actions tab. No secrets are needed for the feed; email and
+push alerts are extras.
 
 1. Push this folder to a new GitHub repo.
 2. Add the secrets you're using under **Settings → Secrets and variables → Actions**.
