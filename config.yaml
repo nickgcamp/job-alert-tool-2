@@ -146,8 +146,8 @@ filters:
     - latam
     - europe
   remote_ok: true
-  # Skip postings older than this (when the board gives a date). Repeats are blocked by the database either way.
-  max_age_hours: 72
+  # Skip postings older than this, in hours (when the board gives a date). 168 = 7 days.
+  max_age_hours: 168
 
 # Quick 1-10 fit from the title (first tier that matches wins), -1 for a lead/manager-level
 # title, +1 for a Twin Cities location. No API key needed.
