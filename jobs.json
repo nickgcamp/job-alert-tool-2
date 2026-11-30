@@ -1,4 +1,96 @@
 {
- "updated_at": "2026-11-30T17:10:58+00:00",
- "jobs": []
+ "updated_at": "2026-11-30T17:17:01+00:00",
+ "jobs": [
+  {
+   "key": "workday:u.s. bank:senior-financial-analyst_2026-0028758",
+   "title": "Senior Financial Analyst",
+   "company": "U.S. Bank",
+   "location": "Minneapolis, MN",
+   "remote": false,
+   "salary": "$105,400.00 - $124,000.00",
+   "posted_at": "2026-11-27T17:12:29.783343+00:00",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Senior-Financial-Analyst_2026-0028758",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  },
+  {
+   "key": "workday:u.s. bank:structured-finance-analyst_2026-0035538",
+   "title": "Structured Finance Analyst",
+   "company": "U.S. Bank",
+   "location": "Saint Paul, MN",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-11-24T17:12:29.783403+00:00",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Structured-Finance-Analyst_2026-0035538",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  },
+  {
+   "key": "greenhouse:jamf:6248431004",
+   "title": "Financial Analyst",
+   "company": "Jamf",
+   "location": "US Remote",
+   "remote": true,
+   "salary": "$67,000 - $100,000",
+   "posted_at": "2026-11-16T17:04:59-05:00",
+   "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6248431004&gh_jid=6248431004",
+   "fit": 8,
+   "source": "greenhouse",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  },
+  {
+   "key": "greenhouse:tactile medical:4459093009",
+   "title": "Senior Business Analyst",
+   "company": "Tactile Medical",
+   "location": "Minneapolis, Minnesota",
+   "remote": false,
+   "salary": "$81,400 - $113,925",
+   "posted_at": "2026-11-10T16:10:25-05:00",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4459093009",
+   "fit": 7,
+   "source": "greenhouse",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  },
+  {
+   "key": "greenhouse:affirm:8202709003",
+   "title": "Affirm Bank Strategic Finance Lead",
+   "company": "Affirm",
+   "location": "Remote US",
+   "remote": true,
+   "salary": "$145,000 - $205,000",
+   "posted_at": "2026-11-18T17:26:27-05:00",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8202709003",
+   "fit": 7,
+   "source": "greenhouse",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  },
+  {
+   "key": "greenhouse:instacart:8407367",
+   "title": "Business Intelligence Manager II",
+   "company": "Instacart",
+   "location": "United States - Remote",
+   "remote": true,
+   "salary": "$153,000 - $161,500",
+   "posted_at": "2026-11-20T17:24:20-05:00",
+   "url": "https://instacart.careers/job/?gh_jid=8407367",
+   "fit": 7,
+   "source": "greenhouse",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  },
+  {
+   "key": "workday:target:lead-analyst-s-op---forecasting-solutions--hybrid-_r0000477082-1",
+   "title": "Lead Analyst S&OP - Forecasting Solutions (Hybrid)",
+   "company": "Target",
+   "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-11-24T17:12:34.879532+00:00",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-Analyst-S-OP---Forecasting-Solutions--Hybrid-_R0000477082-1",
+   "fit": 6,
+   "source": "workday",
+   "found_at": "2026-11-30T17:17:01+00:00"
+  }
+ ]
 }
