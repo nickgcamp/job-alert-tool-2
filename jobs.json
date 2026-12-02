@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-01T07:56:06+00:00",
+ "updated_at": "2026-12-02T09:09:22+00:00",
  "jobs": [
+  {
+   "key": "workday:ameriprise financial:forecasting-and-capacity-planning-analyst-ii_r26_4565",
+   "title": "Forecasting and Capacity Planning Analyst II",
+   "company": "Ameriprise Financial",
+   "location": "Minneapolis, Minnesota",
+   "remote": false,
+   "salary": "$62,300 - $85,700",
+   "posted_at": "2026-11-30T09:08:52.712112+00:00",
+   "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Forecasting-and-Capacity-Planning-Analyst-II_R26_4565",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-02T09:09:22+00:00"
+  },
+  {
+   "key": "greenhouse:coinbase:8434913",
+   "title": "Marketing Insights Analyst, Growth Marketing",
+   "company": "Coinbase",
+   "location": "Remote - USA",
+   "remote": true,
+   "salary": "$139,000 - $154,000",
+   "posted_at": "2026-12-01T16:05:13-05:00",
+   "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
+   "fit": 7,
+   "source": "greenhouse",
+   "found_at": "2026-12-02T09:09:22+00:00"
+  },
+  {
+   "key": "workday:ameriprise financial:business-analyst-ii_r26_4102-2",
+   "title": "Business Analyst II",
+   "company": "Ameriprise Financial",
+   "location": "Minneapolis, Minnesota",
+   "remote": false,
+   "salary": "$66,700 - $91,700",
+   "posted_at": "2026-11-30T09:08:52.712106+00:00",
+   "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Business-Analyst-II_R26_4102-2",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-02T09:09:22+00:00"
+  },
   {
    "key": "workday:u.s. bank:senior-financial-analyst_2026-0028758",
    "title": "Senior Financial Analyst",
