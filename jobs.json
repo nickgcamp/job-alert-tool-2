@@ -1,6 +1,71 @@
 {
- "updated_at": "2026-12-05T02:41:28+00:00",
+ "updated_at": "2026-12-05T11:16:41+00:00",
  "jobs": [
+  {
+   "key": "workday:medtronic:sr-financial-analyst_r82837-1",
+   "title": "Sr Financial Analyst - U.S. Rebates Team",
+   "company": "Medtronic",
+   "location": "State of Minnesota, United States of America",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-01T11:13:27.344545+00:00",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/State-of-Minnesota-United-States-of-America/Sr-Financial-Analyst_R82837-1",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-12-05T11:16:41+00:00"
+  },
+  {
+   "key": "workday:donaldson:senior-pricing-analyst_jr-28645",
+   "title": "Senior Pricing Analyst",
+   "company": "Donaldson",
+   "location": "Bloomington, MN (USA)",
+   "remote": false,
+   "salary": "$84,000 - $105,000",
+   "posted_at": "2026-12-03T11:14:21.634760+00:00",
+   "url": "https://donaldson.wd115.myworkdayjobs.com/DonaldsonCareers/job/Bloomington-MN-USA/Senior-Pricing-Analyst_JR-28645",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-12-05T11:16:41+00:00"
+  },
+  {
+   "key": "workday:securian financial:digital-analytics-sr-analyst--hybrid-_r-011042-1",
+   "title": "Digital Analytics Sr Analyst (Hybrid)",
+   "company": "Securian Financial",
+   "location": "Saint Paul, MN Campus",
+   "remote": false,
+   "salary": "$72,000.00 - $134,000.00",
+   "posted_at": "2026-12-03T11:12:51.730253+00:00",
+   "url": "https://hq.wd12.myworkdayjobs.com/Securian_External/job/Saint-Paul-MN-Campus/Digital-Analytics-Sr-Analyst--Hybrid-_R-011042-1",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-05T11:16:41+00:00"
+  },
+  {
+   "key": "workday:medtronic:principal-financial-analyst_r83110-1",
+   "title": "Principal Financial Analyst",
+   "company": "Medtronic",
+   "location": "Fridley, Minnesota, United States of America",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-02T11:13:27.344510+00:00",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Principal-Financial-Analyst_R83110-1",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-05T11:16:41+00:00"
+  },
+  {
+   "key": "workday:federal reserve system:business-analyst-iii_r-0000034203-1",
+   "title": "Business Analyst III",
+   "company": "Federal Reserve System",
+   "location": "Minneapolis, MN",
+   "remote": false,
+   "salary": "$82,100 - $102,675",
+   "posted_at": "2026-12-01T11:14:06.790025+00:00",
+   "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Business-Analyst-III_R-0000034203-1",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-05T11:16:41+00:00"
+  },
   {
    "key": "workday:ameriprise financial:forecasting-and-capacity-planning-analyst-ii_r26_4565",
    "title": "Forecasting and Capacity Planning Analyst II",
