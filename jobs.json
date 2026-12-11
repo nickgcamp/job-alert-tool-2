@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-10T16:00:22+00:00",
+ "updated_at": "2026-12-11T04:31:08+00:00",
  "jobs": [
+  {
+   "key": "ashby:openai:588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
+   "title": "Strategic Finance, B2B Partnerships & Marketplace",
+   "company": "OpenAI",
+   "location": "San Francisco",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-10T16:41:59.461000+00:00",
+   "url": "https://jobs.ashbyhq.com/openai/588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
+   "fit": 8,
+   "source": "ashby",
+   "found_at": "2026-12-11T04:31:08+00:00"
+  },
+  {
+   "key": "workday:patterson companies:data-taxonomy-analyst-sr_r111996",
+   "title": "Data Taxonomy Analyst Sr",
+   "company": "Patterson Companies",
+   "location": "St Paul, MN",
+   "remote": false,
+   "salary": "$85,500.00 - $113,966.67",
+   "posted_at": "2026-12-10T04:30:43.657628+00:00",
+   "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/St-Paul-MN/Data-Taxonomy-Analyst-Sr_R111996",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-11T04:31:08+00:00"
+  },
+  {
+   "key": "greenhouse:stripe:8404120",
+   "title": "Recruiting Biz Ops - Business Analyst",
+   "company": "Stripe",
+   "location": "US-Remote, Chicago, Atlanta",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-07T16:21:25-05:00",
+   "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+   "fit": 6,
+   "source": "greenhouse",
+   "found_at": "2026-12-11T04:31:08+00:00"
+  },
   {
    "key": "workday:medtronic:senior-financial-analyst_r80861-1",
    "title": "Senior Financial Analyst",
