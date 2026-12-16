@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-16T07:12:23+00:00",
+ "updated_at": "2026-12-16T20:21:31+00:00",
  "jobs": [
+  {
+   "key": "ashby:plaid:e872aa15-c768-40be-8986-2f1fa2a686f3",
+   "title": "Senior Financial Analyst, Corporate Finance & Strategy",
+   "company": "Plaid",
+   "location": "San Francisco HQ / Seattle Office",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-16T18:54:25.796000+00:00",
+   "url": "https://jobs.ashbyhq.com/plaid/e872aa15-c768-40be-8986-2f1fa2a686f3",
+   "fit": 8,
+   "source": "ashby",
+   "found_at": "2026-12-16T20:21:31+00:00"
+  },
+  {
+   "key": "ashby:plaid:a342fecf-4607-42bb-9dce-2952cfa6ad33",
+   "title": "Strategic Finance, GTM & Revenue",
+   "company": "Plaid",
+   "location": "New York City Office / New York City Office",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-16T18:55:03.888000+00:00",
+   "url": "https://jobs.ashbyhq.com/plaid/a342fecf-4607-42bb-9dce-2952cfa6ad33",
+   "fit": 8,
+   "source": "ashby",
+   "found_at": "2026-12-16T20:21:31+00:00"
+  },
+  {
+   "key": "workday:securian financial:financial-reporting-sr-analyst-annuity---individual-life--hybrid-_r-011075-1",
+   "title": "Financial Reporting Sr Analyst-Annuity & Individual Life (Hybrid)",
+   "company": "Securian Financial",
+   "location": "Saint Paul, MN Campus",
+   "remote": false,
+   "salary": "$59,400.00 - $109,200.00",
+   "posted_at": "2026-12-15T20:21:06.967965+00:00",
+   "url": "https://hq.wd12.myworkdayjobs.com/Securian_External/job/Saint-Paul-MN-Campus/Financial-Reporting-Sr-Analyst-Annuity---Individual-Life--Hybrid-_R-011075-1",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-16T20:21:31+00:00"
+  },
   {
    "key": "workday:thrivent:senior-analyst--private-equity-performance---investor-reporting_req-48884",
    "title": "Senior Analyst, Private Equity Performance & Investor Reporting",
@@ -169,45 +208,6 @@
    "fit": 7,
    "source": "workday",
    "found_at": "2026-12-05T11:16:41+00:00"
-  },
-  {
-   "key": "workday:ameriprise financial:forecasting-and-capacity-planning-analyst-ii_r26_4565",
-   "title": "Forecasting and Capacity Planning Analyst II",
-   "company": "Ameriprise Financial",
-   "location": "Minneapolis, Minnesota",
-   "remote": false,
-   "salary": "$62,300 - $85,700",
-   "posted_at": "2026-11-30T09:08:52.712112+00:00",
-   "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Forecasting-and-Capacity-Planning-Analyst-II_R26_4565",
-   "fit": 8,
-   "source": "workday",
-   "found_at": "2026-12-02T09:09:22+00:00"
-  },
-  {
-   "key": "greenhouse:coinbase:8434913",
-   "title": "Marketing Insights Analyst, Growth Marketing",
-   "company": "Coinbase",
-   "location": "Remote - USA",
-   "remote": true,
-   "salary": "$139,000 - $154,000",
-   "posted_at": "2026-12-01T16:05:13-05:00",
-   "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-   "fit": 7,
-   "source": "greenhouse",
-   "found_at": "2026-12-02T09:09:22+00:00"
-  },
-  {
-   "key": "workday:ameriprise financial:business-analyst-ii_r26_4102-2",
-   "title": "Business Analyst II",
-   "company": "Ameriprise Financial",
-   "location": "Minneapolis, Minnesota",
-   "remote": false,
-   "salary": "$66,700 - $91,700",
-   "posted_at": "2026-11-30T09:08:52.712106+00:00",
-   "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Business-Analyst-II_R26_4102-2",
-   "fit": 7,
-   "source": "workday",
-   "found_at": "2026-12-02T09:09:22+00:00"
   }
  ]
 }
