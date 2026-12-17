@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-17T21:22:43+00:00",
+ "updated_at": "2026-12-17T21:32:21+00:00",
  "jobs": [
+  {
+   "key": "workday:patterson companies:pricing---costing-analyst_r112061",
+   "title": "Pricing & Costing Analyst",
+   "company": "Patterson Companies",
+   "location": "St Paul, MN",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-17T21:30:45.297606+00:00",
+   "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/St-Paul-MN/Pricing---Costing-Analyst_R112061",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-17T21:32:21+00:00"
+  },
   {
    "key": "ashby:plaid:e872aa15-c768-40be-8986-2f1fa2a686f3",
    "title": "Senior Financial Analyst, Corporate Finance & Strategy",
