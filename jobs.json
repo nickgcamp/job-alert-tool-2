@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-18T07:14:34+00:00",
+ "updated_at": "2026-12-18T08:30:21+00:00",
  "jobs": [
+  {
+   "key": "workday:toro:sr-financial-analyst--fp-a----the-toro-company_jr18040",
+   "title": "Sr. Financial Analyst (FP&A) - The Toro Company",
+   "company": "Toro",
+   "location": "Bloomington, MN",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-14T08:28:32.758277+00:00",
+   "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Sr-Financial-Analyst--FP-A----The-Toro-Company_JR18040",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-12-18T08:30:21+00:00"
+  },
+  {
+   "key": "workday:toro:analyst-iii--data_jr17018",
+   "title": "Analyst III, Data-The Toro Company (Hybrid)",
+   "company": "Toro",
+   "location": "Bloomington, MN",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-17T08:28:32.758272+00:00",
+   "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Analyst-III--Data_JR17018",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-18T08:30:21+00:00"
+  },
   {
    "key": "workday:patterson companies:pricing---costing-analyst_r112061",
    "title": "Pricing & Costing Analyst",
