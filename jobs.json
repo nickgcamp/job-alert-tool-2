@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-18T16:57:18+00:00",
+ "updated_at": "2026-12-18T21:15:27+00:00",
  "jobs": [
+  {
+   "key": "greenhouse:tactile medical:4538021009",
+   "title": "WFM Reporting Analyst",
+   "company": "Tactile Medical",
+   "location": "Minneapolis, Minnesota",
+   "remote": false,
+   "salary": "$70,800 - $99,120",
+   "posted_at": "2026-12-18T15:32:56-05:00",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4538021009",
+   "fit": 8,
+   "source": "greenhouse",
+   "found_at": "2026-12-18T21:15:27+00:00"
+  },
   {
    "key": "workday:toro:sr-financial-analyst--fp-a----the-toro-company_jr18040",
    "title": "Sr. Financial Analyst (FP&A) - The Toro Company",
