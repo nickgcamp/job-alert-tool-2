@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-19T23:11:00+00:00",
+ "updated_at": "2026-12-19T23:35:43+00:00",
  "jobs": [
+  {
+   "key": "workday:c.h. robinson:data-analyst_r50007",
+   "title": "Data Analyst",
+   "company": "C.H. Robinson",
+   "location": "Eden Prairie, MN United States of America",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-18T23:34:27.626548+00:00",
+   "url": "https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Data-Analyst_R50007",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-19T23:35:43+00:00"
+  },
   {
    "key": "greenhouse:tactile medical:4538021009",
    "title": "WFM Reporting Analyst",
