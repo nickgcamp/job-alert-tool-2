@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-20T01:59:51+00:00",
+ "updated_at": "2026-12-20T02:26:17+00:00",
  "jobs": [
+  {
+   "key": "workday:ecolab:business-analyst--pest-intelligence-e3d-platform-_r00311814",
+   "title": "Business Analyst, PEST Intelligence E3D Platform",
+   "company": "Ecolab",
+   "location": "USA - Minnesota - Saint Paul",
+   "remote": false,
+   "salary": "$76,800.00 - $115,300.00",
+   "posted_at": "2026-12-17T02:24:39.839469+00:00",
+   "url": "https://ecolab.wd1.myworkdayjobs.com/Ecolab_External/job/USA---Minnesota---Saint-Paul/Business-Analyst--PEST-Intelligence-E3D-Platform-_R00311814",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-20T02:26:17+00:00"
+  },
   {
    "key": "workday:c.h. robinson:data-analyst_r50007",
    "title": "Data Analyst",
