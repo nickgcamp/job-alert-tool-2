@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-20T23:42:03+00:00",
+ "updated_at": "2026-12-20T23:53:02+00:00",
  "jobs": [
+  {
+   "key": "workday:target:merchandising-insights-sr-analyst_r0000483330",
+   "title": "Merchandising Insights Sr Analyst",
+   "company": "Target",
+   "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
+   "remote": false,
+   "salary": "$73,000.00 - $132,000.00",
+   "posted_at": "2026-12-17T23:51:55.554976+00:00",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Merchandising-Insights-Sr-Analyst_R0000483330",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-20T23:53:02+00:00"
+  },
+  {
+   "key": "workday:target:data-analyst---ecommerce-product-analytics--experimentation--ml--math-stats-_r0000442291",
+   "title": "Data Analyst - Digital & E-commerce (experimentation, ML, Math/Stats)",
+   "company": "Target",
+   "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
+   "remote": false,
+   "salary": "$69,800.00 - $125,700.00",
+   "posted_at": "2026-12-14T23:51:55.554987+00:00",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Data-Analyst---ECommerce-Product-Analytics--experimentation--ML--Math-Stats-_R0000442291",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2026-12-20T23:53:02+00:00"
+  },
   {
    "key": "workday:ecolab:business-analyst--pest-intelligence-e3d-platform-_r00311814",
    "title": "Business Analyst, PEST Intelligence E3D Platform",
