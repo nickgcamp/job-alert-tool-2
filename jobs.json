@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-21T05:53:47+00:00",
+ "updated_at": "2026-12-21T06:25:11+00:00",
  "jobs": [
+  {
+   "key": "workday:xcel energy:senior-performance-analyst_jr118117-1",
+   "title": "Senior Performance Analyst",
+   "company": "Xcel Energy",
+   "location": "St Paul, MN, 55109",
+   "remote": false,
+   "salary": "$84,900.00 - $120,566.00",
+   "posted_at": "2026-12-18T06:22:24.250246+00:00",
+   "url": "https://xcelenergy.wd1.myworkdayjobs.com/External/job/St-Paul-MN-55109/Senior-Performance-Analyst_JR118117-1",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-21T06:25:11+00:00"
+  },
   {
    "key": "workday:target:merchandising-insights-sr-analyst_r0000483330",
    "title": "Merchandising Insights Sr Analyst",
