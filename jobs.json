@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-21T06:25:11+00:00",
+ "updated_at": "2026-12-21T20:20:47+00:00",
  "jobs": [
+  {
+   "key": "greenhouse:toast:8406780",
+   "title": "Payments Pricing Analyst II [Mid-Market/Enterprise]",
+   "company": "Toast",
+   "location": "Remote, US",
+   "remote": true,
+   "salary": "$72,000 - $115,000",
+   "posted_at": "2026-12-21T14:02:55-05:00",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8406780",
+   "fit": 8,
+   "source": "greenhouse",
+   "found_at": "2026-12-21T20:20:47+00:00"
+  },
   {
    "key": "workday:xcel energy:senior-performance-analyst_jr118117-1",
    "title": "Senior Performance Analyst",
