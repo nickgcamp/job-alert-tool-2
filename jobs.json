@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-23T18:14:11+00:00",
+ "updated_at": "2026-12-23T23:15:30+00:00",
  "jobs": [
+  {
+   "key": "workday:medtronic:sr-financial-analyst_r82837-1",
+   "title": "Sr Financial Analyst - U.S. Rebates Team",
+   "company": "Medtronic",
+   "location": "State of Minnesota, United States of America",
+   "remote": false,
+   "salary": null,
+   "posted_at": "2026-12-22T23:14:03.863498+00:00",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/State-of-Minnesota-United-States-of-America/Sr-Financial-Analyst_R82837-1",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-12-23T23:15:30+00:00"
+  },
+  {
+   "key": "workday:ameriprise financial:sr-business-analyst_r26_4924",
+   "title": "Sr Business Analyst",
+   "company": "Ameriprise Financial",
+   "location": "Minneapolis, Minnesota",
+   "remote": false,
+   "salary": "$83,300 - $114,600",
+   "posted_at": "2026-12-23T23:14:13.325533+00:00",
+   "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Minneapolis-Minnesota/Sr-Business-Analyst_R26_4924",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-23T23:15:30+00:00"
+  },
+  {
+   "key": "ashby:openai:782b0e3d-7ad3-46c9-98e2-d12af7710083",
+   "title": "Technical Intelligence Analyst, Data",
+   "company": "OpenAI",
+   "location": "San Francisco / New York City",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-23T21:13:55.099000+00:00",
+   "url": "https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083",
+   "fit": 6,
+   "source": "ashby",
+   "found_at": "2026-12-23T23:15:30+00:00"
+  },
   {
    "key": "greenhouse:toast:8495179",
    "title": "Senior Pricing Analyst",
