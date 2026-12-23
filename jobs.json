@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-23T03:40:22+00:00",
+ "updated_at": "2026-12-23T17:57:39+00:00",
  "jobs": [
+  {
+   "key": "greenhouse:toast:8495179",
+   "title": "Senior Pricing Analyst",
+   "company": "Toast",
+   "location": "Remote- US ",
+   "remote": true,
+   "salary": "$101,000 - $162,000",
+   "posted_at": "2026-12-23T12:22:41-05:00",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8495179",
+   "fit": 8,
+   "source": "greenhouse",
+   "found_at": "2026-12-23T17:57:39+00:00"
+  },
   {
    "key": "greenhouse:toast:8406780",
    "title": "Payments Pricing Analyst II [Mid-Market/Enterprise]",
