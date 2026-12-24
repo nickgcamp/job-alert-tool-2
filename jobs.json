@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-24T03:43:42+00:00",
+ "updated_at": "2026-12-24T17:49:57+00:00",
  "jobs": [
+  {
+   "key": "greenhouse:gitlab:8999384002",
+   "title": "Senior Revenue Analytics Analyst",
+   "company": "GitLab",
+   "location": "Remote, United States",
+   "remote": true,
+   "salary": "$132,000 - $198,000",
+   "posted_at": "2026-12-24T09:48:59-05:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
+   "fit": 7,
+   "source": "greenhouse",
+   "found_at": "2026-12-24T17:49:57+00:00"
+  },
   {
    "key": "workday:medtronic:sr-financial-analyst_r82837-1",
    "title": "Sr Financial Analyst - U.S. Rebates Team",
