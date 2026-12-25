@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-25T17:57:07+00:00",
+ "updated_at": "2026-12-25T23:04:13+00:00",
  "jobs": [
+  {
+   "key": "workday:thrivent:sr-compl---reg-analyst-lic---financial-crimes-unit_req-49322",
+   "title": "Sr Compl / Reg Analyst LIC - Financial Crimes Unit",
+   "company": "Thrivent",
+   "location": "Remote-Wisconsin",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-22T23:03:06.408328+00:00",
+   "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Wisconsin/Sr-Compl---Reg-Analyst-LIC---Financial-Crimes-Unit_REQ-49322",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-25T23:04:13+00:00"
+  },
   {
    "key": "greenhouse:gitlab:8999384002",
    "title": "Senior Revenue Analytics Analyst",
