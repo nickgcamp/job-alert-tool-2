@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T03:23:35+00:00",
+ "updated_at": "2026-12-26T16:53:46+00:00",
  "jobs": [
   {
    "key": "workday:thrivent:sr-compl---reg-analyst-lic---financial-crimes-unit_req-49322",
@@ -247,19 +247,6 @@
    "fit": 8,
    "source": "workday",
    "found_at": "2026-12-16T20:21:31+00:00"
-  },
-  {
-   "key": "workday:thrivent:senior-analyst--private-equity-performance---investor-reporting_req-48884",
-   "title": "Senior Analyst, Private Equity Performance & Investor Reporting",
-   "company": "Thrivent",
-   "location": "MN - Minneapolis",
-   "remote": false,
-   "salary": "$123,199.00 - $166,680.00",
-   "posted_at": "2026-12-09T04:31:36.884359+00:00",
-   "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/MN---Minneapolis/Senior-Analyst--Private-Equity-Performance---Investor-Reporting_REQ-48884",
-   "fit": 8,
-   "source": "workday",
-   "found_at": "2026-12-12T04:33:24+00:00"
   }
  ]
 }
