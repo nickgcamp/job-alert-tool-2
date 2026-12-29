@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-29T04:15:49+00:00",
+ "updated_at": "2026-12-29T18:56:49+00:00",
  "jobs": [
+  {
+   "key": "workday:graco:senior-financial-analyst_r0023006-1",
+   "title": "Senior Financial Analyst",
+   "company": "Graco",
+   "location": "Minneapolis, Minnesota, USA (Tech Center)",
+   "remote": false,
+   "salary": "$75,000.00 - $131,200.00",
+   "posted_at": "2026-12-28T18:56:24.654842+00:00",
+   "url": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Minneapolis-Minnesota-USA-Tech-Center/Senior-Financial-Analyst_R0023006-1",
+   "fit": 9,
+   "source": "workday",
+   "found_at": "2026-12-29T18:56:49+00:00"
+  },
   {
    "key": "workday:thrivent:sr-compl---reg-analyst-lic---financial-crimes-unit_req-49322",
    "title": "Sr Compl / Reg Analyst LIC - Financial Crimes Unit",
