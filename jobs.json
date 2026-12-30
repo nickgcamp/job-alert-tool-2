@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-29T19:10:48+00:00",
+ "updated_at": "2026-12-30T00:48:42+00:00",
  "jobs": [
+  {
+   "key": "lever:quantum health:3b4a07e4-3774-41c2-a9a9-4899901b580b",
+   "title": "Lead Business Intelligence Analyst (CirrusMD)",
+   "company": "Quantum Health",
+   "location": "Remote",
+   "remote": true,
+   "salary": null,
+   "posted_at": "2026-12-29T20:41:11.577000+00:00",
+   "url": "https://jobs.lever.co/quantum-health/3b4a07e4-3774-41c2-a9a9-4899901b580b",
+   "fit": 7,
+   "source": "lever",
+   "found_at": "2026-12-30T00:48:42+00:00"
+  },
   {
    "key": "workday:graco:senior-financial-analyst_r0023006-1",
    "title": "Senior Financial Analyst",
