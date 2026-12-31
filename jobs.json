@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T18:43:47+00:00",
+ "updated_at": "2026-12-31T00:04:35+00:00",
  "jobs": [
   {
    "key": "workday:donaldson:business-intelligence---crm-analyst_jr-28720",
@@ -247,45 +247,6 @@
    "fit": 8,
    "source": "workday",
    "found_at": "2026-12-17T21:32:21+00:00"
-  },
-  {
-   "key": "ashby:plaid:e872aa15-c768-40be-8986-2f1fa2a686f3",
-   "title": "Senior Financial Analyst, Corporate Finance & Strategy",
-   "company": "Plaid",
-   "location": "San Francisco HQ / Seattle Office",
-   "remote": true,
-   "salary": null,
-   "posted_at": "2026-12-16T18:54:25.796000+00:00",
-   "url": "https://jobs.ashbyhq.com/plaid/e872aa15-c768-40be-8986-2f1fa2a686f3",
-   "fit": 8,
-   "source": "ashby",
-   "found_at": "2026-12-16T20:21:31+00:00"
-  },
-  {
-   "key": "ashby:plaid:a342fecf-4607-42bb-9dce-2952cfa6ad33",
-   "title": "Strategic Finance, GTM & Revenue",
-   "company": "Plaid",
-   "location": "New York City Office / New York City Office",
-   "remote": true,
-   "salary": null,
-   "posted_at": "2026-12-16T18:55:03.888000+00:00",
-   "url": "https://jobs.ashbyhq.com/plaid/a342fecf-4607-42bb-9dce-2952cfa6ad33",
-   "fit": 8,
-   "source": "ashby",
-   "found_at": "2026-12-16T20:21:31+00:00"
-  },
-  {
-   "key": "workday:securian financial:financial-reporting-sr-analyst-annuity---individual-life--hybrid-_r-011075-1",
-   "title": "Financial Reporting Sr Analyst-Annuity & Individual Life (Hybrid)",
-   "company": "Securian Financial",
-   "location": "Saint Paul, MN Campus",
-   "remote": false,
-   "salary": "$59,400.00 - $109,200.00",
-   "posted_at": "2026-12-15T20:21:06.967965+00:00",
-   "url": "https://hq.wd12.myworkdayjobs.com/Securian_External/job/Saint-Paul-MN-Campus/Financial-Reporting-Sr-Analyst-Annuity---Individual-Life--Hybrid-_R-011075-1",
-   "fit": 8,
-   "source": "workday",
-   "found_at": "2026-12-16T20:21:31+00:00"
   }
  ]
 }
