@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-31T07:25:02+00:00",
+ "updated_at": "2026-12-31T08:03:16+00:00",
  "jobs": [
+  {
+   "key": "workday:allina health:quality-assurance-performance-improvement-analyst_r-0077779",
+   "title": "Quality Assurance Performance Improvement Analyst",
+   "company": "Allina Health",
+   "location": "Allina Health Emergency Medical Services St Paul",
+   "remote": false,
+   "salary": "$35.61 to $48.81 per hour",
+   "posted_at": "2026-12-28T08:02:17.202002+00:00",
+   "url": "https://allina.wd5.myworkdayjobs.com/External/job/Allina-Health-Emergency-Medical-Services-St-Paul/Quality-Assurance-Performance-Improvement-Analyst_R-0077779",
+   "fit": 7,
+   "source": "workday",
+   "found_at": "2026-12-31T08:03:16+00:00"
+  },
   {
    "key": "workday:donaldson:business-intelligence---crm-analyst_jr-28720",
    "title": "Business Intelligence & CRM Analyst",
