@@ -1,6 +1,19 @@
 {
- "updated_at": "2027-01-01T18:55:17+00:00",
+ "updated_at": "2027-01-01T19:05:28+00:00",
  "jobs": [
+  {
+   "key": "workday:u.s. bank:trust-financial-management-analyst_2026-0039413",
+   "title": "Trust Financial Management Analyst",
+   "company": "U.S. Bank",
+   "location": "Saint Paul, MN",
+   "remote": false,
+   "salary": "$73,525.00 - $86,500.00",
+   "posted_at": "2026-12-31T19:04:18.907307+00:00",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Trust-Financial-Management-Analyst_2026-0039413",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2027-01-01T19:05:28+00:00"
+  },
   {
    "key": "workday:allina health:quality-assurance-performance-improvement-analyst_r-0077779",
    "title": "Quality Assurance Performance Improvement Analyst",
