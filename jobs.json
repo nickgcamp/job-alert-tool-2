@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T19:05:28+00:00",
+ "updated_at": "2027-01-02T00:48:47+00:00",
  "jobs": [
   {
    "key": "workday:u.s. bank:trust-financial-management-analyst_2026-0039413",
@@ -221,19 +221,6 @@
    "fit": 8,
    "source": "workday",
    "found_at": "2026-12-19T23:35:43+00:00"
-  },
-  {
-   "key": "greenhouse:tactile medical:4538021009",
-   "title": "WFM Reporting Analyst",
-   "company": "Tactile Medical",
-   "location": "Minneapolis, Minnesota",
-   "remote": false,
-   "salary": "$70,800 - $99,120",
-   "posted_at": "2026-12-18T15:32:56-05:00",
-   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4538021009",
-   "fit": 8,
-   "source": "greenhouse",
-   "found_at": "2026-12-18T21:15:27+00:00"
   }
  ]
 }
