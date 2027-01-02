@@ -1,6 +1,19 @@
 {
- "updated_at": "2027-01-02T07:50:49+00:00",
+ "updated_at": "2027-01-02T08:33:16+00:00",
  "jobs": [
+  {
+   "key": "workday:u.s. bank:corporate-trust-financial-management-analyst_2026-0039393",
+   "title": "Corporate Trust Financial Management Analyst",
+   "company": "U.S. Bank",
+   "location": "Saint Paul, MN",
+   "remote": false,
+   "salary": "$66,810.00 - $78,600.00",
+   "posted_at": "2026-12-31T08:30:41.966990+00:00",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Corporate-Trust-Financial-Management-Analyst_2026-0039393",
+   "fit": 8,
+   "source": "workday",
+   "found_at": "2027-01-02T08:33:16+00:00"
+  },
   {
    "key": "workday:u.s. bank:trust-financial-management-analyst_2026-0039413",
    "title": "Trust Financial Management Analyst",
